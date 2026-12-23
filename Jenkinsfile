@@ -9,7 +9,7 @@ pipeline{
     }
     stage("2. Build and execute application"){
       steps{
-        bat 'C:\\Users\\STUDENT\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe app.py'
+        bat 'python3 app.py'
       }
     }
 
