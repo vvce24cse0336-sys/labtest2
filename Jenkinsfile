@@ -9,7 +9,7 @@ pipeline{
     }
     stage("2. Build and execute application"){
       steps{
-        bat 'python3 app.py'
+        bat 'python app.py'
       }
     }
 
