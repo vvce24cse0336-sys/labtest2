@@ -8,7 +8,7 @@ pipeline{
       }
     }
     stage("2. Build and execute application"){
-      seps{
+      steps{
         bat 'python app.py'
       }
     }
